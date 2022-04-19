@@ -8,3 +8,7 @@ Welcome to the study wiki!
   * 용어2-1
 
 [Test](https://github.com/PlusZ47/study)
+
+[미생성 문서1](https://github.com/PlusZ47/study/wiki/미생성)
+
+[[미생성 분서2]]
